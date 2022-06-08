@@ -1,4 +1,4 @@
-# Product Biografie 
+# The 5 sprints
 
 ## Sprint 1
 
