@@ -34,6 +34,18 @@ Today me and my teammate started working on different kinds of concepts. We didn
 
 ## Sprint 2
 
+### Monday 30-05-2022
+Fiver
+
+### Tuesday 31-05-2022
+Practicing with three.js.
+
+### Wednesday 1-06-2022
+Practicing with rendering 3D models in three.js.
+
+### Friday 3-06-2022
+Render 3D model Ilojo bar in three.js.
+
 ## Sprint 3
 
 ## Sprint 4
