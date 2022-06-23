@@ -77,6 +77,8 @@ After that I changed the security of the API to public so that everyone can use 
 
 <img width="1440" alt="Screen Shot 2022-06-23 om 15 21 34" src="https://user-images.githubusercontent.com/70694320/175308956-11473704-7553-464f-b259-c13d4c2abfa4.png">
 
+The API is done. Now it was time to load the API. I started
+
 
 ## Sprint 4
 
