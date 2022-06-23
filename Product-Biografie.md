@@ -335,7 +335,11 @@ I feel like this was the most important subject next to Browser Technologies for
 In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
 </details>
 <details>
-<summary>:heavy_check_mark: Browser Technologies</summary>
-In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
+<summary>:x: Human Centered Design</summary>
+Because our users live in Nigeria, I couldn't test the website with them. The only way we could adjust our website to the living situation there, was by getting information from Femke van Zeijl during the meetings.
+</details>
+<details>
+<summary>:x: Real Time Web</summary>
+Real Time Web is really different from this project. Adding any live events was in no way useful for this project. The users have a bad internet connection and have older phones. 
 </details>
 
