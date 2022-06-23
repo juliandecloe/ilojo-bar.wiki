@@ -36,9 +36,13 @@ We realised that we didn't have time to create a whole 3D model of the Ilojo bar
 [fiver-3d-model-debrief.pdf](https://github.com/juliandecloe/ilojo-bar/files/8868802/fiver-3d-model-debrief.pdf)
 
 
-I started learning how to use three.js. I had no idea where to start, so I used a [Youtube tutorial](https://youtu.be/8jP4xpga6yY) to get the hang of the basics. After messing around with it for a while I realised it is not that hard. You just have to get used to the build in functions and how to use it.
+I started learning how to use Three.js. I had no idea where to start, so I used a [Youtube tutorial](https://youtu.be/8jP4xpga6yY) to get the hang of the basics. After messing around with it for a while I realised it is not that hard. You just have to get used to the build in functions and how to use it.
 
-After messing around with the basics of three.js, I started practicing with loading 3D models in three.js. This was a dramatic experience. I tried multiple tutorials and searched the internet for so long. But nothing I tried worked. For some reason it kept giving errors. Eventually I saw a solution on [stackoverflow](https://stackoverflow.com/questions/59719623/gltfloader-error-cannot-read-property-itemstart-of-undefined). Someone stated that the GLTFLoader library should always match with the three.js library. Eventually I found someone who gave a right combination of three.js and GLTFLoader. After that all the errors where gone and I loaded my first 3D model (a GLTF file) into my website.
+If you want to see how I learned Three.js, check out my Weekly Nerds article:
+
+[https://github.com/juliandecloe/weekly-nerd-2122/wiki/Three.js](https://github.com/juliandecloe/weekly-nerd-2122/wiki/Three.js)
+
+After messing around with the basics of Three.js, I started practicing with loading 3D models in three.js. This was a dramatic experience. I tried multiple tutorials and searched the internet for so long. But nothing I tried worked. For some reason it kept giving errors. Eventually I saw a solution on [stackoverflow](https://stackoverflow.com/questions/59719623/gltfloader-error-cannot-read-property-itemstart-of-undefined). Someone stated that the GLTFLoader library should always match with the Three.js library. Eventually I found someone who gave a right combination of Three.js and GLTFLoader. After that all the errors where gone and I loaded my first 3D model (a GLTF file) into my website.
 
 The time is finally here. The 3D model of the Ilojo bar is finished. It looks way better than we expected it too:
 
