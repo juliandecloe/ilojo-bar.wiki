@@ -319,20 +319,23 @@ The performance was still not optimal, so first we decided to use PNG instead of
 ## Reflection
 
 <details>
-<summary>Web App From Scratch</summary>
+<summary>:x: Web App From Scratch</summary>
 It was hard to actually use our knowledge from WAFS because we worked server side. Also fetching the Prismic.io API works different than I was used to, so even that was not something I learned from WAFS.
 </details>
 <details>
-<summary>CSS To The Rescue</summary>
+<summary>:heavy_check_mark: CSS To The Rescue</summary>
 I didn't do very much on this part, because my teammate was more focussed on CSS. I did change some of his code to give it more structure. The CSS To The Rescue teacher 'Sanne' actually gave me some tips on how to organize your CSS code, so that is something I really used during this project.
 </details>
 <details>
-<summary>Progressive Web App</summary>
+<summary>:heavy_check_mark: Progressive Web App</summary>
 I feel like this was the most important subject next to Browser Technologies for this project. During this subject I learned how to work with Node.js and how to render HTML using EJS. I also learned how to work with service workers and routes. So for me this was a really useful subject to use in this project. Service workers is really useful for this project because it is important for people in Nigeria that have bad internet connection to be able to see the website even if they don't have internet. They must have visited the website before to make this works, but it is still really useful.
 </details>
 <details>
-<summary>Browser Technologies</summary>
+<summary>:heavy_check_mark: Browser Technologies</summary>
 In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
 </details>
-
+<details>
+<summary>:heavy_check_mark: Browser Technologies</summary>
+In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
+</details>
 
