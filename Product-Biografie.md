@@ -57,6 +57,81 @@ At 1pm we had another meeting with van Zeijl. We presented what we've been worki
 
 ## Sprint 3
 
+In this sprint I was a little bit more absent than normal because I was moving out of my parents house. Due to that I only started working on server side rendering using ejs. 
+
+```
+<%- include('./partials/head') %>
+
+<body class="home-page">
+<main>
+  <section class="ilojo-area">
+    <img src="img/ilojoenvirpng.png" srcset="img/ilojoenvirpng.webp" alt="ilojo bar street" />
+    <a href="/bar">
+      <img src="img/ilojobarfallback.png" srcset="img/ilojobarfallback.webp" alt="2d view of building" />
+    </a>
+  </section>
+  <section class="welcome-sign">
+    <div class="sign">
+      <h1><span>WELCOME TO</span><span>ILOJO BAR</span></h1>
+      <p>EXPERIENCE THE STORIES</p>
+      <address>Tinubu Square, Lagos</address>
+    </div>
+    <img src="img/poles-sign.png" srcset="img/poles-sign.webp" alt="poles" />
+  </section>
+</main>
+
+<%- include('./partials/foot') %>
+```
+
+On the /bar route I loaded the title of every story using the Prismic API. I changed all spaces to underscores using `story.title.split(' ').join('_').toLowerCase()` to make the route of every story a little bit cleaner.
+
+```
+    <ol class="menu">
+      <li>
+        <legend>Swipe to discover!</legend>
+        <img src="img/swipe.png" srcset="img/swipe.webp" alt="swipe icon">
+      </li>
+      <% stories.forEach(story => { %>
+      <% let storyTitle = story.title.split(' ').join('_').toLowerCase() %>
+      <li>
+        <img src="<%= story.img %>" alt="<%= storyTitle %>">
+        <a href="/<%= storyTitle %>"><h2><%- story.title %></h2></a>
+        <a href="/<%= storyTitle %>">Discover</a>
+      </li>
+      <% }) %>
+    </ol>
+
+```
+
+I made a general story route in which the story is loaded using the Prismic API. Because there is a maximum of 7 images, I chose to create 7 img elements. If there are less than 7 images, the img element will be hidden using `onerror="this.style.display='none'"`.
+
+```
+<header>
+        <a href="/bar" class="back">
+            <img src="img/back-button.png" srcset="img/back-button.webp" alt="back arrow" />
+        </a>
+        <img
+          src="img/wood-sign.png" srcset="img/wood-sign.webp" alt="wooden ilojo bar sign attached to ropes" class="wood-sign">
+        <% let storyTitle = singleStory.title.split(' ').join('_').toLowerCase() %>           
+        <h1><%- singleStory.title %></h1>
+    </header>
+    <main>
+        <% singleStory.text.forEach(paragraph => { %>
+        <p><%- paragraph.text %></p>
+        <% }) %>
+        <img src="<%- singleStory.images[0].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[1].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[2].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[3].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[4].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[5].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[6].url %>" onerror="this.style.display='none'" alt="">
+    </main>
+```
+
+
+## Sprint 4
+
 During this sprint I started working on the Prismic.io API. I used the stories that we got from van Zeijl to create an API. It was hard figuring out how Prismic.io works. I started making a new repository:
 
 <img width="1440" alt="newrepo" src="https://user-images.githubusercontent.com/70694320/175306918-e043c3da-3e46-40da-969c-f6c3e89e256d.png">
@@ -136,8 +211,5 @@ app.get('/story', async (req, res) => {
     res.render('story', { stories })
 })
 ```
-
-
-## Sprint 4
 
 ## Sprint 5
