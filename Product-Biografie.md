@@ -77,7 +77,65 @@ After that I changed the security of the API to public so that everyone can use 
 
 <img width="1440" alt="Screen Shot 2022-06-23 om 15 21 34" src="https://user-images.githubusercontent.com/70694320/175308956-11473704-7553-464f-b259-c13d4c2abfa4.png">
 
-The API is done. Now it was time to load the API. I started
+The API is done. Now it was time to load the API. 
+
+I started installing some Prismic packages I needed:
+
+```
+npm install @prismicio/helpers @prismicio/client node-fetch
+```
+
+Now I needed to create an API client:
+```
+import fetch from 'node-fetch'
+import * as prismic from '@prismicio/client'
+const repoName = 'ilojobar';
+const accessToken = '';
+const routes = [
+  {
+    type: 'info',
+    path: '/story',
+  },
+]
+
+export const client = prismic.createClient(repoName, { 
+  fetch, 
+  accessToken,
+  routes,
+})
+```
+
+The next step was to connect to the Prismic API:
+
+```
+import * as prismicH from "@prismicio/helpers";
+import { client } from './config/prismicConfig.js';
+
+app.use((req, res, next) => {
+    res.locals.ctx = {
+        prismicH,
+    }
+    next()
+})
+
+app.get('/story', async (req, res) => {
+    let stories = await client.getAllByType('info')
+
+    console.log(stories)
+
+    stories = stories.map(story => {
+        return {
+            "uid": story.uid,
+            "title": story.data.title[0].text,
+            "text": story.data.text
+        }
+    })
+
+    stories = stories.sort((a, b) => a.uid - b.uid)
+
+    res.render('story', { stories })
+})
+```
 
 
 ## Sprint 4
