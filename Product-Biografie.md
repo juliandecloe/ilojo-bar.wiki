@@ -139,7 +139,6 @@ app.get('/story', async (req, res) => {
 
 ## Sprint 4
 
-
 In this sprint I was a little bit more absent than normal because I was moving out of my parents house. Due to that I only started working on server side rendering using ejs. 
 
 ```
@@ -213,3 +212,110 @@ I made a general story route in which the story is loaded using the Prismic API.
 ```
 
 ## Sprint 5
+
+I started this sprint checking the browser support using [Can I Use?](https://caniuse.com/). Our CSS was not too complex, so we came to the conclusion that it works on every browser. Sadly we didn't had the time and opportunity to actually test it on devices in the device lab.
+
+<img width="1440" alt="Screen Shot 2022-06-23 om 16 21 44" src="https://user-images.githubusercontent.com/70694320/175322229-46891838-26e3-4218-9447-7ea623c3d051.png">
+
+After this I added service workers to our website to change it into a Progressive Web App. I started making a manifest file with some basic information about the website.
+
+```
+{
+    "theme_color": "#B37659",
+    "background_color": "#B37659",
+    "display": "browser",
+    "scope": "/",
+    "start_url": "/",
+    "name": "Ilojo Bar",
+    "short_name": "Ilojo Bar",
+    "description": "A virtual monument for Ilojo Bar from Lagos - Nigeria",
+    "icons": [
+        {
+            "src": "img/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-256x256.png",
+            "sizes": "256x256",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-384x384.png",
+            "sizes": "384x384",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
+```
+
+Then I went on and added a service worker file to my public folder and in the foot.ejs I called the service worker file.
+
+```
+<script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+                return registration.update();
+            })
+    }
+</script>
+```
+
+Now I started writing the service worker file using the file I used from PWA:
+
+```
+const cacheName = 'site-v1';
+const dynamicCacheName = 'site-dynamic-v1';
+const cacheAssets = [
+  '/style.css'
+];
+
+self.addEventListener('install', event => {
+    event.waitUntil(
+        caches.open(cacheName).then(cache => {
+            cache.addAll(cacheAssets);
+        })
+    )
+})
+
+self.addEventListener('activate', event => {
+    event.waitUntil(
+        caches.keys().then(keys => {
+            return Promise.all(keys
+                .filter(key => key !== cacheName && key !== dynamicCacheName)
+                .map(key => caches.delete(key))
+            )
+        })
+    );
+});
+
+self.addEventListener('fetch', event => {
+    event.respondWith(
+        caches.match(event.request).then(response => {
+            return response || fetch(event.request).then(fetchRes => {
+                return caches.open(dynamicCacheName).then(cache => {
+                    cache.put(event.request.url, fetchRes.clone());
+                    return fetchRes;
+                })
+            });
+        })
+    );
+});
+```
+
+The last thing on the list was the performance. The performance was for some reason really low. After using lighthouse we found out that the Largest Contentfull Paint was 11 seconds. This is extremely long. The only thing that was actually loaded at 10 seconds was the favicon that we didn't even have, so after adding one this random bug was fixed and the performance was already a bit better.
+
+The performance was still not optimal, so first we decided to use PNG instead of SVG files. Even though SVG files are way smaller, it is heavier for the website because it has code which has to be rendered into shapes. So PNG is better. After that we decided to change the PNG files to WebP and use PNG as a fallback image.
+
+<img width="1440" alt="Screen Shot 2022-06-23 om 12 57 59" src="https://user-images.githubusercontent.com/70694320/175325514-8d53fa8a-8b57-4750-8a56-006d0cc9cf4b.png">
+
+
+## Reflection
+
+
