@@ -57,7 +57,26 @@ At 1pm we had another meeting with van Zeijl. We presented what we've been worki
 
 ## Sprint 3
 
-During this sprint I started working on the Prismic.io API. I used the stories from 
+During this sprint I started working on the Prismic.io API. I used the stories that we got from van Zeijl to create an API. It was hard figuring out how Prismic.io works. I started making a new repository:
+
+<img width="1440" alt="newrepo" src="https://user-images.githubusercontent.com/70694320/175306918-e043c3da-3e46-40da-969c-f6c3e89e256d.png">
+
+Next I created a custom type including two tabs:
+
+<img width="1439" alt="Screen Shot 2022-06-23 om 15 13 09" src="https://user-images.githubusercontent.com/70694320/175307148-e9ceeb1e-9f9d-4824-bb57-7555087cedb2.png">
+
+<img width="1440" alt="Screen Shot 2022-06-23 om 15 14 05" src="https://user-images.githubusercontent.com/70694320/175307242-86753422-5e9a-4d0e-a349-022f2d313f31.png">
+
+Then I created for every story a document:
+
+<img width="1440" alt="Screen Shot 2022-06-23 om 15 14 55" src="https://user-images.githubusercontent.com/70694320/175307406-c08beebf-edd9-4df8-b4cc-5986f3e9b17f.png">
+
+For every story I filled in the title and the text. I also started adding the images to the second tab.
+
+After that I changed the security of the API to public so that everyone can use it without a key.
+
+<img width="1440" alt="Screen Shot 2022-06-23 om 15 21 34" src="https://user-images.githubusercontent.com/70694320/175308956-11473704-7553-464f-b259-c13d4c2abfa4.png">
+
 
 ## Sprint 4
 
