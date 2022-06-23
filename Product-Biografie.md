@@ -57,6 +57,8 @@ At 1pm we had another meeting with van Zeijl. We presented what we've been worki
 
 ## Sprint 3
 
+During this sprint I started working on the Prismic.io API. I used the stories from 
+
 ## Sprint 4
 
 ## Sprint 5
