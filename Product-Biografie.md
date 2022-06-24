@@ -327,10 +327,20 @@ I also learned manipulating data from API's by using filter and mapping. This is
 This course gave me some extra insights and basics that are really important for developers. I noticed that I fully understood this part during the Meesterproef while this part went really flawless.
 
 ### CSS To The Rescue
-I didn't do very much on this part, because my teammate was more focussed on CSS. I did change some of his code to give it more structure. The CSS To The Rescue teacher 'Sanne' actually gave me some tips on how to organize your CSS code, so that is something I really used during this project.
+I honestly have to say that I didn't really like this course. I noticed that I get annoyed at CSS really quickly. I think the reason for this is that you don't really get any error messages. So if something doesn't work you just have to try some different things to get it to work. I get more fun out of Javascript while if there is an error, you go deeper into the same code until it works. 
+
+I do have to say that this course learned me some really useful tricks in CSS. For example using `calc()` or `var()`. This makes it way easier to code some things. I also learned how even CSS can be used for interaction design, which is something that never came to my mind. Even though I learned some new tricks me in particular didn't use any of them in the Meesterproef because it was mostly my teammate who used CSS. I did refactor his CSS code, but still didn't use any new tricks.
+
+#### Conclusion
+CSS is not really my thing, but even though I didn't like it that much, there is a lot to learn from CSS and this is still interesting to me.  
 
 ### Progressive Web App
-I feel like this was the most important subject next to Browser Technologies for this project. During this subject I learned how to work with Node.js and how to render HTML using EJS. I also learned how to work with service workers and routes. So for me this was a really useful subject to use in this project. Service workers is really useful for this project because it is important for people in Nigeria that have bad internet connection to be able to see the website even if they don't have internet. They must have visited the website before to make this works, but it is still really useful.
+I feel like this was the most important course next to Browser Technologies for the Meesterproef. During this course I learned how to work with Node.js and how to render HTML using EJS. I also learned how to work with service workers and routes. So for me this was a really useful course for this project. Service workers is really useful for this project because it is important for people in Nigeria that have bad internet connection to be able to see the website even if they don't have internet. They must have visited the website before to make this works, but it is still really useful.
+
+Performance is not really new to me because I've already done a lot with performance for my work where I made the website. I always use [GTMetrix](https://gtmetrix.com/) to check the performance because it gives more detailed feedback. I always find it weird, but for some reason I like working on performance. Maybe the reason for that is that performance is not always caused by code, so the solution is not always using code. Sometimes it is nice to step away from code for a second.
+
+#### Conclusion
+I finally learned the difference between client and server side and can decide when to use server side or client side. Next to that I worked with performance before this minor and I find it nice that I had the change to actually do something with it again. This was definitely the most useful course for the Meesterproef.
 
 ### Browser Technologies
 In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
