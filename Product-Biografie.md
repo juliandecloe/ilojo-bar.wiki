@@ -318,28 +318,27 @@ The performance was still not optimal, so first we decided to use PNG instead of
 
 ## Reflection
 
-<details>
-<summary>:x: Web App From Scratch</summary>
-It was hard to actually use our knowledge from WAFS because we worked server side. Also fetching the Prismic.io API works different than I was used to, so even that was not something I learned from WAFS.
-</details>
-<details>
-<summary>:heavy_check_mark: CSS To The Rescue</summary>
+### Web App From Scratch
+I'm always used to code really structured because I like to keep my code clear. This course gave me some new insides on how to make it even clearer. A good example is using modules. During this project I really noticed difference in how I coded before and how I code now. It is way more structured than before which gives my code a better overview. I think this is really important for the future as well because if other developers are looking at my code they should be able to understand it as well.
+
+I also learned manipulating data from API's by using filter and mapping. This is definitely something I'll use a lot in the future. Not only for data from API's, but also manipulating arrays in general. Arrays are way more useful than I thought.
+
+#### Conclusion
+This course gave me some extra insights and basics that are really important for developers. I noticed that I fully understood this part during the Meesterproef while this part went really flawless.
+
+### CSS To The Rescue
 I didn't do very much on this part, because my teammate was more focussed on CSS. I did change some of his code to give it more structure. The CSS To The Rescue teacher 'Sanne' actually gave me some tips on how to organize your CSS code, so that is something I really used during this project.
-</details>
-<details>
-<summary>:heavy_check_mark: Progressive Web App</summary>
+
+### Progressive Web App
 I feel like this was the most important subject next to Browser Technologies for this project. During this subject I learned how to work with Node.js and how to render HTML using EJS. I also learned how to work with service workers and routes. So for me this was a really useful subject to use in this project. Service workers is really useful for this project because it is important for people in Nigeria that have bad internet connection to be able to see the website even if they don't have internet. They must have visited the website before to make this works, but it is still really useful.
-</details>
-<details>
-<summary>:heavy_check_mark: Browser Technologies</summary>
+
+### Browser Technologies
 In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
-</details>
-<details>
-<summary>:heavy_check_mark: Human Centered Design</summary>
+
+### Human Centered Design
 Because our users live in Nigeria, I couldn't test the website with them. The only way we could adjust our website to the living situation there, was by getting information from Femke van Zeijl during the meetings.
-</details>
-<details>
-<summary>:x: Real Time Web</summary>
+
+### Real Time Web
 Real Time Web is really different from this project. Adding any live events was in no way useful for this project. The users have a bad internet connection and have older phones. 
-</details>
+
 
