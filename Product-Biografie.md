@@ -343,12 +343,25 @@ Performance is not really new to me because I've already done a lot with perform
 I finally learned the difference between client and server side and can decide when to use server side or client side. Next to that I worked with performance before this minor and I find it nice that I had the change to actually do something with it again. This was definitely the most useful course for the Meesterproef.
 
 ### Browser Technologies
-In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary.
+The core of this course is a good user experience for everyone. I learned what progressive enhancement is and how to prioritize some features over others. How I could make sure that every user with any kind of browser is able to use the core of my website. Really interesting how much there is to take into account. Feature detection is also a really interesting subject that I never included in my code ever.
+
+In Nigeria they don't have the newest phones and browsers, so it is very important to make the website compatible for every users browser. So we were really careful using CSS properties. We also wanted to add feature detection like `@supports { }`, but because of our careful coding this was not necessary. So next to Progressive Web App, this course was really important for the Meesterproef.
+
+#### Conclusion
+It is really interesting how much there is to take into account while coding. It feels almost impossible to take everything into account, but this subject is definitely really important if you are making a website. This was also really useful for the Meesterproef.
 
 ### Human Centered Design
-Because our users live in Nigeria, I couldn't test the website with them. The only way we could adjust our website to the living situation there, was by getting information from Femke van Zeijl during the meetings.
+I think this was the most useless course of them all. It didn't feel like I really learned something during this course. It was mostly just creating something and testing it with the target audience. This is something I've been doing since the start of Communication and Multimedia Design. This course has potential to learn more to the students, but it is too abstract. Every week was the same.
+
+#### Conclusion
+I didn't like this course. It didn't feel really useful and I didn't use this course in any way during the Meesterproef.  
 
 ### Real Time Web
-Real Time Web is really different from this project. Adding any live events was in no way useful for this project. The users have a bad internet connection and have older phones. 
+This was by far the most fun course. I loved working with real-time events. Even though I'm not really happy about my grade because of the effort I put in it, I still really like this project. We also had a lot of freedom in what we wanted to make. I think this is the only project I will keep working on in the future. I can proudly say that I dealt with real-time complexity.
+
+It would've been so cool doing something with real-time during the Meesterproef, but the concept just wasn't there sadly. Maybe if we had more time I could do something with real-time events But that doesn't mean I won't use socket.io in the future.
+
+#### Conclusion
+Really cool course! I loved working on it. Sadly I wasn't able to use it in the Meesterproef even though it would have been amazing. I now know how to work with real-time events and combine it with data. Maybe in the future I will do something again with sockets!
 
 
